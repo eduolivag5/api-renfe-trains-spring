@@ -4,3 +4,5 @@
 target
 *.md
 postgres_data
+*.log
+*.sql
